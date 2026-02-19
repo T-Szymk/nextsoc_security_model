@@ -33,10 +33,12 @@
 
 #abbr.list()
 #abbr.make(
-//  ("DFT", "Design-For-Testability"),
-//  ("OTP", "One-Time Programmable"),
-//  ("SoC", "System-on-Chip"),
-//  ("RMA", "Return Material Authorization"),
+  ("FIB", "Focused Ion Beam"),
+  ("JTAG", "Joint Test Action Group"),
+  ("DFT", "Design-For-Testability"),
+  ("OTP", "One-Time Programmable"),
+  ("SoC", "System-on-Chip"),
+  ("RMA", "Return Material Authorization"),
 )
 
 #pagebreak()
@@ -45,6 +47,8 @@
 #set heading(numbering: "1.")
 
 #include("chapters/intro.typ")
+#include("chapters/security_goals.typ")
+#include("chapters/threat_model.typ")
 
 #pagebreak()
 #bibliography("references.bib")
